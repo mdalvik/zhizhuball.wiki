@@ -4,3 +4,5 @@ Welcome to the zhizhuball wiki!
 
 http://www.speedkq.com/  NBA直播  全免费 
 http://www.zhizhuball.com/  各大联赛 足球 篮球
+
+技术交流：qq 3529452758
